@@ -11,7 +11,8 @@ public class main {
             System.out.println("1. Show Balance: ");
             System.out.println("2. Deposit: ");
             System.out.println("3. Withdraw: ");
-            System.out.println("4. Exit: ");
+            System.out.println("4. Interests calculator");
+            System.out.println("5. Exit: ");
 
             choice = scan.nextInt();
 
@@ -23,13 +24,15 @@ public class main {
                     break;
                 case 3: balance -= adaw.withdraw(balance);
                     break;
-                case 4: System.out.println("Thanks for using me)))");
+                case 4: System.out.printf("$%.2f\n", adaw.interests());
+                    System.out.println("Calculated!!!");
+                    break;
+                case 5: System.out.println("Thanks for using me)))");
                     IsRunning = false;
                     break;
                 default:
                     System.out.println("Invalid choice!");
             }
-
         }
     }
 }

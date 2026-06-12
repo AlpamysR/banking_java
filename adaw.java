@@ -29,7 +29,23 @@ class adaw {
             return amount;
         }
     }
-    static double interests(double balance){
-        
+    static double interests(){
+        double amount;
+        double interest;
+        int time;
+        System.out.print("Enter amount of money: ");
+        amount = scan.nextDouble();
+        System.out.print("Enter percent per year: ");
+        interest = scan.nextDouble();
+        System.out.print("Enter duration in deposit: ");
+        time = scan.nextInt();
+        double a = amount*Math.pow((1+interest/100), time);
+        if(amount<0 || interest<0 || time<0){
+            System.out.println("Invalid!");
+            return 0;
+        }
+        else{
+            return a;
+        }
     }
 }
